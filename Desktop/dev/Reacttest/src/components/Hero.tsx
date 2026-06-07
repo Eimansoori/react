@@ -11,7 +11,7 @@ function Hero() {
         </p>
         <div className="hero-actions">
           <a href="#start" className="button button-primary">Get started</a>
-          <a href="https://www.eimansoori.com" className="button button-secondary" target="_blank" rel="noreferrer">My_CV</a>
+          <a href="https://www.eimansoori.com" className="button button-secondary"  rel="noreferrer">My_CV</a>
         </div>
       </div>
 
